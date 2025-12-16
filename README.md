@@ -19,9 +19,14 @@ As an AI-first developer, I believe in:
 Comprehensive guides for key development processes:
 
 - **[Git Workflow](workflows/git-workflow.md)** - Clean version control practices for AI-first development
-- **[Project Planning](workflows/project-planning.md)** - How to plan and scope projects effectively *(coming soon)*
-- **Software Development** - Best practices for writing maintainable code *(coming soon)*
-- **Testing Practices** - Comprehensive testing strategies *(coming soon)*
+
+**Project Planning** (choose your approach):
+- **[Lightweight Planning](workflows/lightweight-project-planning.md)** - Streamlined planning for learning projects, prototypes, and exploration (AICE-style)
+- **[Comprehensive Planning](workflows/project-planning.md)** - Detailed planning for production apps, client work, and complex projects
+
+**Coming Soon:**
+- **Software Development** - Best practices for writing maintainable code
+- **Testing Practices** - Comprehensive testing strategies
 
 ### Templates
 
@@ -95,19 +100,20 @@ Share practices with teammates or use as a starting point for team standards.
 
 ```
 dev-practices/
-├── README.md              # This file
-├── workflows/             # Process documentation
-│   ├── git-workflow.md
-│   ├── project-planning.md
-│   ├── software-development.md
-│   └── testing-practices.md
-├── templates/             # Reusable templates
+├── README.md                          # This file
+├── workflows/                         # Process documentation
+│   ├── git-workflow.md               # Version control practices
+│   ├── lightweight-project-planning.md  # Learning/prototype planning
+│   ├── project-planning.md           # Production planning
+│   ├── software-development.md       # (coming soon)
+│   └── testing-practices.md          # (coming soon)
+├── templates/                         # Reusable templates
 │   ├── pull-request-template.md
 │   ├── project-setup-checklist.md
 │   └── .gitignore-templates/
-├── skills/                # Claude Code skills (mirrored)
+├── skills/                            # Claude Code skills (mirrored)
 │   └── git-workflow/
-└── tools/                 # Automation scripts
+└── tools/                             # Automation scripts
     └── scripts/
 ```
 
@@ -116,7 +122,8 @@ dev-practices/
 | Workflow | Status | Description |
 |----------|--------|-------------|
 | Git Workflow | ✅ Complete | Version control best practices |
-| Project Planning | 🚧 In Progress | Planning and scoping projects |
+| Lightweight Project Planning | ✅ Complete | Streamlined planning for learning & prototypes |
+| Comprehensive Project Planning | ✅ Complete | Detailed planning for production projects |
 | Software Development | 📝 Planned | Code quality and architecture |
 | Testing Practices | 📝 Planned | Comprehensive testing strategies |
 | Code Review | 📝 Planned | Reviewing code effectively |
@@ -161,7 +168,9 @@ External resources that inform these practices:
 - Created repo structure
 - Added Git Workflow guide (comprehensive, AI-first focused)
 - Created git-workflow Claude Code skill
-- Established project planning as next workflow
+- Added Comprehensive Project Planning workflow
+- Added Lightweight Project Planning workflow (AICE-inspired)
+- Established dual planning approaches: learning vs. production
 
 ## License
 
